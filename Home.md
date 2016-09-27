@@ -1,6 +1,8 @@
 #Présentation
 Zord est un CMS de publication/exploitation en ligne de fichiers XML, sous licence LGPL v.3
 
+Projet porté par le laboratoire DICEN, CNAM Parid-IDF, dans le cadre du doctorat de Chloé Girard : http://www.dicen-idf.org/membre/girard-chloe/
+
 Projet commandité et financé à l'origine par les édition Droz ([http://www.droz.org/](http://www.droz.org/)) avec le soutien du Centre national du livre ([http://www.centrenationaldulivre.fr/](http://www.centrenationaldulivre.fr/))
 
 Il a été développé initialement par David Dauvergne ([http://archicol.fr/](http://archicol.fr/))
